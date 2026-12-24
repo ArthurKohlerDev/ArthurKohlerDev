@@ -100,16 +100,6 @@ Além desses projetos, desenvolvo soluções de uso interno e proprietário. Seu
 ![xUnit](https://img.shields.io/badge/xUnit-5B9BD5?style=for-the-badge&logo=dotnet&logoColor=white)
 ![pytest](https://img.shields.io/badge/pytest-0A9EDC?style=for-the-badge&logo=pytest&logoColor=white)
 
-## Eventos e aprendizado
-
-<div align="center">
-
-<a href="https://hackbrasil.com/"><img src="./assets/hack-brasil-2026.svg" width="100%" alt="Hack Brasil 2026 — Saúde e Bem-Estar" /></a>
-
-</div>
-
-**[Hack Brasil 2026](https://hackbrasil.com/)** — participação na trilha de Saúde e Bem-Estar, com desenvolvimento de uma solução tecnológica em equipe.
-
 ---
 
 ## Atividade no GitHub
